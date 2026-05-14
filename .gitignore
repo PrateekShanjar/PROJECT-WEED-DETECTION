@@ -1,0 +1,37 @@
+# --- Project Folders to Ignore ---
+weed-detection-1/
+.vscode/
+crop-1/
+Maize-and-Weed-detection-1/
+merged_dataset/
+Soyabean-and-weed-1/
+venv/
+weed-and-crop-1/
+
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- Virtual environments ---
+env/
+.venv/
+venv/
+
+# --- Model / Training Logs ---
+runs/
+weights/
+*.onnx
+*.tflite
+*.pt
+*.pth
+
+# --- OS / Editor Files ---
+.DS_Store
+Thumbs.db
+
+# --- Temporary Files ---
+*.log
+*.tmp
+*.bak
